@@ -1,0 +1,9 @@
+== ToDo: GET /items
+[{"title":"Сдать итоговую","description":"РИС","completed":true,"id":1}]
+== ShortURL: GET /YkXIVw (редирект)
+307 -> https://github.com/fastapi/fastapi
+== ShortURL: GET /stats/YkXIVw
+{"short_id":"YkXIVw","full_url":"https://github.com/fastapi/fastapi","created_at":"2026-11-29 19:29:26"}
+== 404 на несуществующее
+todo 404
+short 404
