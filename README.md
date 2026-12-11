@@ -32,11 +32,11 @@ docker run -d -p 8000:80 -v todo_data:/app/data todo-service
 docker run -d -p 8001:80 -v shorturl_data:/app/data shorturl-service
 ```
 
-Готовые образы с Docker Hub:
+Готовые образы с Docker Hub ([todo-service](https://hub.docker.com/r/pavelk210/todo-service), [shorturl-service](https://hub.docker.com/r/pavelk210/shorturl-service), платформа linux/amd64):
 
 ```bash
-docker run -d -p 8000:80 -v todo_data:/app/data DOCKERHUB_USER/todo-service:latest
-docker run -d -p 8001:80 -v shorturl_data:/app/data DOCKERHUB_USER/shorturl-service:latest
+docker run -d -p 8000:80 -v todo_data:/app/data pavelk210/todo-service:latest
+docker run -d -p 8001:80 -v shorturl_data:/app/data pavelk210/shorturl-service:latest
 ```
 
 ## Проверка
